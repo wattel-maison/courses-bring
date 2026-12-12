@@ -9,7 +9,7 @@
       "jour": "Sam 12",
       "repas": "midi",
       "titre": "Œuf cocotte, champignons, lard et comté",
-      "slug": "oeuf-cocotte",
+      "slug": "uf-cocotte-champignons-lard-et-comte",
       "livre": "Daylycieux",
       "page": 70,
       "cout": 9
@@ -18,7 +18,7 @@
       "jour": "Dim 13",
       "repas": "midi",
       "titre": "Filet de maquereau, sauce vierge pistache et cardamome",
-      "slug": "maquereau-pistache",
+      "slug": "filet-de-maquereau-sauce-vierge-pistache-et-cardamome",
       "livre": "Ottolenghi Simple",
       "page": 244,
       "cout": 15
@@ -36,7 +36,7 @@
       "jour": "Mar 15",
       "repas": "midi (5 adultes) → mer midi",
       "titre": "Pasta alla norcina",
-      "slug": "pasta-norcina",
+      "slug": "pasta-alla-norcina",
       "livre": "Whoogy's tome 2",
       "page": 96,
       "cout": 24
@@ -44,8 +44,8 @@
     {
       "jour": "Mar 15",
       "repas": "soir → mer soir, jeu soir",
-      "titre": "Soupe potimarron-lentilles, échalotes frites",
-      "slug": "soupe-potimarron-lentilles",
+      "titre": "Soupe de courge et lentilles aux échalotes frites",
+      "slug": "soupe-de-courge-et-lentilles-aux-echalotes-frites",
       "livre": "Alison Roman",
       "page": 74,
       "cout": 16
@@ -53,10 +53,10 @@
     {
       "jour": "Ven 18",
       "repas": "soir",
-      "titre": "Mont d'Or au four",
+      "titre": "Mont d'Or, ail noir et vin jaune",
       "slug": "mont-d-or",
-      "livre": "Frichti",
-      "page": 40,
+      "livre": "Whoogy's tome 2",
+      "page": 142,
       "cout": 14
     }
   ]
