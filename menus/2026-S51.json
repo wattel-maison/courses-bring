@@ -43,21 +43,12 @@
     },
     {
       "jour": "Mar 15",
-      "repas": "soir",
+      "repas": "soir → mer soir, jeu soir",
       "titre": "Soupe potimarron-lentilles, échalotes frites",
       "slug": "soupe-potimarron-lentilles",
       "livre": "Alison Roman",
       "page": 74,
-      "cout": 8
-    },
-    {
-      "jour": "Mer 16",
-      "repas": "soir → jeu soir",
-      "titre": "Spanakopita (feta, épinards, pâte filo)",
-      "slug": "spanakopita",
-      "livre": "Daylycieux",
-      "page": 192,
-      "cout": 14
+      "cout": 16
     },
     {
       "jour": "Ven 18",
