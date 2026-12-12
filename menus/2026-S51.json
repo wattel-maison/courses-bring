@@ -1,0 +1,72 @@
+{
+  "semaine": "S51",
+  "dates": "du samedi 12 (midi) au vendredi 18 décembre 2026",
+  "liste": "2026-S51",
+  "basiques": 58,
+  "note": "Samedi soir déjà prévu · lundi soir absents · mardi midi à 5 adultes · jeudi et vendredi : le soir seulement · potimarron et Mont d'Or déjà à la maison · salade de fenouil avec chaque plat · basiques = pain (17), petit-déj/fruits/laitages (20), fenouil (5), garde 2 jours (10), lait de croissance (6).",
+  "recettes": [
+    {
+      "jour": "Sam 12",
+      "repas": "midi",
+      "titre": "Œuf cocotte, champignons, lard et comté",
+      "slug": "oeuf-cocotte",
+      "livre": "Daylycieux",
+      "page": 70,
+      "cout": 9
+    },
+    {
+      "jour": "Dim 13",
+      "repas": "midi",
+      "titre": "Filet de maquereau, sauce vierge pistache et cardamome",
+      "slug": "maquereau-pistache",
+      "livre": "Ottolenghi Simple",
+      "page": 244,
+      "cout": 15
+    },
+    {
+      "jour": "Dim 13",
+      "repas": "soir → lun midi",
+      "titre": "Saucisse lentilles",
+      "slug": "saucisse-lentilles",
+      "livre": "Daylycieux",
+      "page": 158,
+      "cout": 14
+    },
+    {
+      "jour": "Mar 15",
+      "repas": "midi (5 adultes) → mer midi",
+      "titre": "Pasta alla norcina",
+      "slug": "pasta-norcina",
+      "livre": "Whoogy's tome 2",
+      "page": 96,
+      "cout": 24
+    },
+    {
+      "jour": "Mar 15",
+      "repas": "soir",
+      "titre": "Soupe potimarron-lentilles, échalotes frites",
+      "slug": "soupe-potimarron-lentilles",
+      "livre": "Alison Roman",
+      "page": 74,
+      "cout": 8
+    },
+    {
+      "jour": "Mer 16",
+      "repas": "soir → jeu soir",
+      "titre": "Spanakopita (feta, épinards, pâte filo)",
+      "slug": "spanakopita",
+      "livre": "Daylycieux",
+      "page": 192,
+      "cout": 14
+    },
+    {
+      "jour": "Ven 18",
+      "repas": "soir",
+      "titre": "Mont d'Or au four",
+      "slug": "mont-d-or",
+      "livre": "Frichti",
+      "page": 40,
+      "cout": 14
+    }
+  ]
+}
